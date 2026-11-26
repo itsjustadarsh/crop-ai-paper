@@ -1,0 +1,41 @@
+{
+  "model_type": "Random Forest with embedded MinMax+Standard scaling \u2014 ONNX",
+  "feature_names": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "num_features": 7,
+  "num_classes": 22,
+  "crop_mapping": {
+    "apple": "apple",
+    "banana": "banana",
+    "blackgram": "blackgram",
+    "chickpea": "chickpea",
+    "coconut": "coconut",
+    "coffee": "coffee",
+    "cotton": "cotton",
+    "grapes": "grapes",
+    "jute": "jute",
+    "kidneybeans": "kidneybeans",
+    "lentil": "lentil",
+    "maize": "maize",
+    "mango": "mango",
+    "mothbeans": "mothbeans",
+    "mungbean": "mungbean",
+    "muskmelon": "muskmelon",
+    "orange": "orange",
+    "papaya": "papaya",
+    "pigeonpeas": "pigeonpeas",
+    "pomegranate": "pomegranate",
+    "rice": "rice",
+    "watermelon": "watermelon"
+  },
+  "model_classes_type": "string",
+  "research_best_model": "Random Forest",
+  "notes": "This ONNX artifact is the paper winner model and the deployed model."
+}
